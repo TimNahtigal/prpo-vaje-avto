@@ -3,7 +3,7 @@
 ```powershell
 docker compose up -d          # PostgreSQL on localhost:5432
 mvn quarkus:dev               # app on http://localhost:8080/api/v1
-``
+```
 
 ## Try it
 
